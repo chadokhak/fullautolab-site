@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>풀오토랩 | 자동매매 소프트웨어 개발·공급</title>
+<meta name="description" content="풀오토랩은 자동매매 소프트웨어 풀오토를 개발하고 공급합니다. 이용 등급과 요금, 이용 안내를 확인하세요.">
+<link rel="icon" href="favicon.png">
+<meta property="og:title" content="풀오토랩">
+<meta property="og:description" content="자동매매 소프트웨어 개발·공급">
+<meta property="og:image" content="https://fullautolab.kr/logo.png">
+<style>
+:root{--blue:#1658d8;--blue2:#0d3fa6;--navy:#0e1f42;--ink:#1c2740;--sub:#5b6781;--line:#e4e9f2;--bg2:#f5f8fd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.7;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--navy);letter-spacing:-.3px}
+.brand img{height:38px}
+.menu{display:flex;gap:30px;font-size:15px;font-weight:600;color:#33405c}
+.menu a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;padding:13px 26px;border-radius:8px;font-size:16px}
+.btn:hover{background:var(--blue2)}
+.btn.ghost{background:#fff;color:var(--blue);border:1.5px solid var(--blue)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff 0%,#eef4ff 100%)}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;align-items:end;gap:20px;min-height:560px}
+.hero .txt{padding:90px 0 96px}
+.tag{display:inline-block;color:var(--blue);font-weight:700;font-size:14px;letter-spacing:2px;margin-bottom:18px}
+h1{font-size:46px;line-height:1.28;margin:0 0 22px;color:var(--navy);letter-spacing:-1.2px}
+h1 em{font-style:normal;color:var(--blue)}
+.hero p{font-size:18px;color:var(--sub);margin:0 0 34px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero svg{display:block;width:100%;height:auto}
+section{padding:92px 0}
+.alt{background:var(--bg2)}
+h2{font-size:32px;margin:0 0 12px;color:var(--navy);letter-spacing:-.8px}
+.lead{color:var(--sub);font-size:17px;margin:0 0 44px}
+.eyebrow{color:var(--blue);font-weight:700;font-size:13px;letter-spacing:2px;margin-bottom:10px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 28px}
+.card h3{margin:0 0 10px;font-size:19px;color:var(--navy)}
+.card p{margin:0;color:var(--sub);font-size:15.5px}
+.num{font-size:13px;font-weight:800;color:var(--blue);letter-spacing:1px;margin-bottom:14px}
+.prod{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.list{list-style:none;margin:0;padding:0}
+.list li{position:relative;padding:0 0 16px 30px;font-size:16.5px}
+.list li:before{content:"";position:absolute;left:0;top:9px;width:16px;height:9px;border-left:3px solid var(--blue);border-bottom:3px solid var(--blue);transform:rotate(-45deg)}
+.list b{color:var(--navy)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:34px;box-shadow:0 18px 50px rgba(22,88,216,.09)}
+.panel .row{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.panel .row:last-child{border-bottom:0}
+.panel .row span:first-child{color:var(--sub)}
+.panel .row span:last-child{font-weight:700;color:var(--navy)}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
+.plan{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px 24px 28px;display:flex;flex-direction:column}
+.plan .nm{font-weight:800;font-size:18px;color:var(--navy);letter-spacing:.5px}
+.plan .ds{color:var(--sub);font-size:14px;margin:4px 0 22px;min-height:44px}
+.plan .pr{font-size:34px;font-weight:800;color:var(--navy);letter-spacing:-1px;line-height:1.1}
+.plan .pr small{font-size:15px;font-weight:600;color:var(--sub);letter-spacing:0}
+.plan .un{font-size:13px;color:var(--sub);margin:8px 0 22px}
+.plan ul{list-style:none;margin:0;padding:22px 0 0;border-top:1px solid var(--line);font-size:14.5px;flex:1}
+.plan li{position:relative;padding:0 0 11px 22px}
+.plan li:before{content:"";position:absolute;left:0;top:8px;width:11px;height:6px;border-left:2.5px solid var(--blue);border-bottom:2.5px solid var(--blue);transform:rotate(-45deg)}
+.plan.vip{background:var(--navy);border-color:var(--navy);color:#fff}
+.plan.vip .nm,.plan.vip .pr{color:#fff}.plan.vip .ds,.plan.vip .un,.plan.vip .pr small{color:#b8c6e6}
+.plan.vip ul{border-top-color:rgba(255,255,255,.18)}.plan.vip li:before{border-color:#7fb0ff}
+.badge{display:inline-block;background:#7fb0ff;color:var(--navy);font-size:12px;font-weight:800;padding:3px 10px;border-radius:20px;margin-bottom:12px;align-self:flex-start}
+.extra{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.extra b{color:var(--navy);font-size:17px}.extra span{color:var(--sub);font-size:15px}
+.extra .p{font-weight:800;color:var(--navy);font-size:20px;white-space:nowrap}
+.note{color:var(--sub);font-size:14px;margin-top:18px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:34px}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 22px}
+.step h3{margin:0 0 8px;font-size:17px;color:var(--navy)}.step p{margin:0;color:var(--sub);font-size:14.5px}
+.tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15.5px}
+.tbl th,.tbl td{padding:16px 20px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tbl th{width:200px;background:#f9fbfe;color:var(--navy);font-weight:700}
+.tbl tr:last-child th,.tbl tr:last-child td{border-bottom:0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contact .card .big{font-size:26px;font-weight:800;color:var(--navy);margin:6px 0 4px;letter-spacing:-.5px}
+footer{background:var(--navy);color:#b8c6e6;padding:46px 0 40px;font-size:14px}
+footer .top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:24px}
+footer b{color:#fff;font-size:17px}
+footer .info{line-height:2}
+footer .dis{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;font-size:12.5px;color:#8fa0c6}
+@media(max-width:920px){
+ .menu{display:none}.hero .w{grid-template-columns:1fr;min-height:0}.hero .txt{padding:60px 0 20px}h1{font-size:34px}
+ .g3,.g4,.steps,.prod,.contact{grid-template-columns:1fr}section{padding:64px 0}h2{font-size:26px}
+ .tbl th{width:118px}.plan .ds{min-height:0}
+}
+</style>
+</head>
+<body>
+<header><div class="w nav">
+ <a class="brand" href="#top"><img src="symbol.png" alt="">풀오토랩</a>
+ <nav class="menu"><a href="#about">회사 소개</a><a href="#product">제품</a><a href="#price">이용 요금</a><a href="#guide">이용 안내</a><a href="#contact">문의</a></nav>
+</div></header>
+
+<div class="hero" id="top"><div class="w">
+ <div class="txt">
+  <div class="tag">FULL AUTO LAB</div>
+  <h1>감정 없이 정해진 기준대로<br><em>자동매매 소프트웨어</em>를<br>만들고 공급합니다</h1>
+  <p>풀오토랩은 자동매매 프로그램 풀오토를 개발하고<br>이용자에게 맞는 설정과 운용 환경을 지원합니다</p>
+  <div class="cta"><a class="btn" href="#price">이용 요금 보기</a><a class="btn ghost" href="#contact">도입 문의</a></div>
+ </div>
+ <svg viewBox="0 0 560 520" aria-hidden="true">
+  <defs>
+   <linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f74f0"/><stop offset="1" stop-color="#0d3fa6"/></linearGradient>
+   <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc0ff"/><stop offset="1" stop-color="#4f8cf2"/></linearGradient>
+   <linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6e5ff"/><stop offset="1" stop-color="#a9c8ff"/></linearGradient>
+   <pattern id="w1" width="26" height="22" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="16" height="12" fill="#ffffff" opacity=".2"/></pattern>
+   <pattern id="w2" width="20" height="18" patternUnits="userSpaceOnUse"><rect x="4" y="4" width="12" height="10" fill="#ffffff" opacity=".34"/></pattern>
+   <pattern id="w3" width="14" height="30" patternUnits="userSpaceOnUse"><rect x="3" y="0" width="2" height="30" fill="#ffffff" opacity=".28"/></pattern>
+  </defs>
+  <rect x="20" y="250" width="92" height="270" fill="url(#c)"/><rect x="20" y="250" width="92" height="270" fill="url(#w2)"/>
+  <rect x="448" y="200" width="100" height="320" fill="url(#c)"/><rect x="448" y="200" width="100" height="320" fill="url(#w2)"/>
+  <rect x="96" y="150" width="124" height="370" fill="url(#b)"/><rect x="96" y="150" width="124" height="370" fill="url(#w1)"/>
+  <polygon points="96,150 158,112 220,150" fill="#7fb0ff"/>
+  <rect x="352" y="118" width="118" height="402" fill="url(#b)"/><rect x="352" y="118" width="118" height="402" fill="url(#w3)"/>
+  <rect x="200" y="46" width="172" height="474" fill="url(#a)"/><rect x="200" y="46" width="172" height="474" fill="url(#w1)"/>
+  <rect x="200" y="46" width="60" height="474" fill="#ffffff" opacity=".07"/>
+  <rect x="268" y="14" width="36" height="32" fill="#0d3fa6"/><rect x="284" y="0" width="4" height="16" fill="#0d3fa6"/>
+  <rect x="246" y="474" width="80" height="46" fill="#0a2f80"/><rect x="262" y="486" width="48" height="34" fill="#cfe0ff" opacity=".85"/>
+ </svg>
+</div></div>
+
+<section id="about"><div class="w">
+ <div class="eyebrow">ABOUT</div>
+ <h2>풀오토랩이 하는 일</h2>
+ <p class="lead">매매 판단을 프로그램에 맡길 수 있도록<br>소프트웨어를 만들고 꾸준히 관리합니다</p>
+ <div class="g3">
+  <div class="card"><div class="num">01</div><h3>소프트웨어 개발</h3><p>풀오토를 직접 설계하고 개발합니다<br>PC 프로그램과 휴대폰 앱을 함께 제공합니다</p></div>
+  <div class="card"><div class="num">02</div><h3>검증과 개선</h3><p>5년치 데이터로 기준을 검증하고<br>거래소 변화에 맞춰 계속 업데이트합니다</p></div>
+  <div class="card"><div class="num">03</div><h3>맞춤 지원</h3><p>이용자가 요청한 사양에 맞춰<br>설정과 기능을 조정해 드립니다</p></div>
+ </div>
+</div></section>
+
+<section id="product" class="alt"><div class="w prod">
+ <div>
+  <div class="eyebrow">PRODUCT</div>
+  <h2>풀오토</h2>
+  <p class="lead">차트로만 매매하는 코인 자동매매 프로그램입니다</p>
+  <ul class="list">
+   <li><b>정해진 기준대로 자동 실행</b><br>진입부터 청산까지 내장된 기준에 따라 주문합니다</li>
+   <li><b>이용자 본인 계정에서 작동</b><br>자금은 이용자의 거래소 계정에 그대로 있습니다</li>
+   <li><b>PC와 휴대폰에서 확인</b><br>밖에서도 현황을 보고 정지할 수 있습니다</li>
+   <li><b>꾸준한 업데이트</b><br>기능 개선과 오류 수정을 계속 제공합니다</li>
+  </ul>
+ </div>
+ <div class="panel">
+  <div class="row"><span>제품 형태</span><span>PC 프로그램 · 휴대폰 앱</span></div>
+  <div class="row"><span>지원 거래소</span><span>딥코인 · OKX</span></div>
+  <div class="row"><span>매매 기준 봉</span><span>15분 · 1시간 · 4시간</span></div>
+  <div class="row"><span>원격 제어</span><span>휴대폰 앱 · 텔레그램</span></div>
+  <div class="row"><span>출금 권한</span><span>사용하지 않음</span></div>
+ </div>
+</div></section>
+
+<section id="price"><div class="w">
+ <div class="eyebrow">PRICING</div>
+ <h2>이용 요금</h2>
+ <p class="lead">필요한 지원 범위에 맞춰 등급을 고를 수 있습니다<br>모든 금액은 부가가치세 별도입니다</p>
+ <div class="g4">
+  <div class="plan"><div class="nm">실버</div><div class="ds">프로그램만 필요한 분</div>
+   <div class="pr">100<small>만 원</small></div><div class="un">월 이용료</div>
+   <ul><li>풀오토 프로그램 이용</li><li>휴대폰 앱 · 원격 제어</li><li>업데이트와 오류 수정</li></ul></div>
+  <div class="plan"><div class="nm">골드</div><div class="ds">설정 지원이 필요한 분</div>
+   <div class="pr">300<small>만 원</small></div><div class="un">월 이용료</div>
+   <ul><li>실버의 모든 내용</li><li>맞춤 설정 월 최대 2회</li></ul></div>
+  <div class="plan"><div class="nm">플래티넘</div><div class="ds">폭넓은 지원이 필요한 분</div>
+   <div class="pr">500<small>만 원</small></div><div class="un">월 이용료</div>
+   <ul><li>골드의 모든 내용</li><li>맞춤 설정 월 최대 10회</li><li>홈페이지 제작 (희망 시)</li></ul></div>
+  <div class="plan vip"><span class="badge">평생 이용</span><div class="nm">VIP</div><div class="ds">기간 제한 없이 이용할 분</div>
+   <div class="pr">1<small>억 원</small></div><div class="un">평생 이용권 (1회 결제)</div>
+   <ul><li>플래티넘의 모든 내용</li><li>이용 기간 평생</li></ul></div>
+ </div>
+ <p class="note">맞춤 설정은 이용자가 요청한 사양에 따라 프로그램의 설정과 조건을 조정하는 서비스입니다<br>횟수는 요청할 수 있는 최대 횟수이며 쓰지 않은 횟수는 다음 달로 넘어가지 않습니다</p>
+</div></section>
+
+<section id="guide" class="alt"><div class="w">
+ <div class="eyebrow">GUIDE</div>
+ <h2>이용 안내</h2>
+ <p class="lead">상담부터 이용 시작까지의 순서와 계약 조건입니다</p>
+ <div class="steps">
+  <div class="step"><div class="num">STEP 1</div><h3>상담</h3><p>필요한 지원 범위를 확인하고 등급을 안내합니다</p></div>
+  <div class="step"><div class="num">STEP 2</div><h3>계약</h3><p>이용 계약서를 전자서명으로 체결합니다</p></div>
+  <div class="step"><div class="num">STEP 3</div><h3>결제</h3><p>사업자 계좌로 대금을 받고 증빙을 발행합니다</p></div>
+  <div class="step"><div class="num">STEP 4</div><h3>이용 시작</h3><p>이용 승인 뒤 바로 프로그램을 쓸 수 있습니다</p></div>
+ </div>
+ <table class="tbl">
+  <tr><th>청약철회</th><td>계약서를 받은 날(이용이 그보다 늦게 시작된 경우 이용 시작일)부터 14일 이내에는 대금 전액을 환급합니다</td></tr>
+  <tr><th>중도 해지</th><td>14일이 지난 뒤에도 언제든지 해지할 수 있으며 이용한 기간을 등급별 월 이용료로 정산한 뒤 나머지를 환급합니다<br>평생 이용권은 플래티넘 월 이용료를 기준으로 정산합니다</td></tr>
+  <tr><th>금지 사항</th><td>프로그램의 복제 · 분해 · 제3자 제공은 금지되며 위반하면 이용이 중지되고 대금은 환급하지 않습니다</td></tr>
+  <tr><th>프로그램의 성격</th><td>풀오토는 이용자 본인의 거래소 계정에서 주문을 실행하는 매매 보조 도구입니다<br>풀오토랩은 이용자의 자금을 보관하거나 운용하지 않으며 특정 매매를 권유하지 않습니다</td></tr>
+ </table>
+ <p class="note">자세한 조건은 이용 계약서에 따릅니다</p>
+</div></section>
+
+<section id="contact"><div class="w">
+ <div class="eyebrow">CONTACT</div>
+ <h2>문의</h2>
+ <p class="lead">도입 상담과 등급 안내를 도와드립니다</p>
+ <div class="contact">
+  <div class="card"><div class="num">전화</div><div class="big">050-7878-1122</div><p>평일 오전 10시 ~ 오후 9시</p></div>
+  <div class="card"><div class="num">오시는 길</div><div class="big" style="font-size:20px">광주광역시 서구 상무중앙로 114, 2층</div><p>방문 상담은 전화로 먼저 예약해 주세요</p></div>
+ </div>
+</div></section>
+
+<footer><div class="w">
+ <div class="top">
+  <div><b>풀오토랩</b><div class="info">상호 : 풀오토랩 | 대표 : 김영석 | 사업자등록번호 : 774-25-02311<br>주소 : 광주광역시 서구 상무중앙로 114, 2층 | 대표번호 : 050-7878-1122</div></div>
+ </div>
+ <div class="dis">풀오토는 매매 보조 도구이며 수익을 보장하지 않습니다<br>투자 판단과 결과는 사용자 본인에게 있습니다<br><br>© 풀오토랩</div>
+</div></footer>
+</body>
+</html>
